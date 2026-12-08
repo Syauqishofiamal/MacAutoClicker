@@ -1,0 +1,32 @@
+# Environment & secrets (never commit)
+.env
+.env.*
+*.env
+*.pem
+*.p12
+*.key
+*.mobileprovision
+*.certSigningRequest
+secrets/
+credentials.json
+
+# Build artifacts & local caches
+.build/
+dist/
+*.app/
+*.zip
+*.dmg
+*.pkg
+DerivedData/
+
+# macOS & editor clutter
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+*.swp
+*.swo
+.vscode/
+.idea/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
